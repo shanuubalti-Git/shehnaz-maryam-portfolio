@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Portfolio of Shehnaz Maryam, BSCS student working on UI design, branding and web." />
+    <title>Shehnaz Maryam - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap"
+        rel="stylesheet" />
+    <style>
+        :root {
+            --glacier: #123A44;
+            /* header, footer, headings */
+            --glacier-soft: #1F6F78;
+            /* links, accents on light */
+            --apricot: #F0A93B;
+            /* highlight on dark */
+            --snow: #F2F7F8;
+            /* page background */
+            --card: #FFFFFF;
+            --ink: #1B2B31;
+            /* body text */
+            --muted: #55696F;
+            --line: #D5E2E5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+            font-size: 1.05rem;
+            line-height: 1.65;
+            background: var(--snow);
+            color: var(--ink);
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        a {
+            color: var(--glacier-soft);
+        }
+
+        a:focus-visible,
+        .project-box:focus-visible {
+            outline: 3px solid var(--apricot);
+            outline-offset: 3px;
+        }
+
+        /* Header */
+        header {
+            background: var(--glacier);
+            color: #fff;
+            padding: 48px 20px;
+        }
+
+        .header-inner {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--apricot);
+            background: #0c2a32;
+        }
+
+        header h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: #fff;
+        }
+
+        header p {
+            margin: 6px 0 0;
+            font-size: 1.15rem;
+            color: var(--apricot);
+        }
+
+        /* Sections */
+        section {
+            padding: 36px 20px 8px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: var(--glacier);
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--line);
+        }
+
+        section p {
+            max-width: 70ch;
+            margin: 0 0 8px;
+        }
+
+        .contact p {
+            color: var(--muted);
+        }
+
+        .contact strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        /* Skills */
+        .skills ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills li {
+            background: var(--card);
+            border: 1.5px solid var(--glacier-soft);
+            color: var(--glacier);
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 999px;
+        }
+
+        /* Projects */
+        .project-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 22px;
+        }
+
+        .project-box {
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            overflow: hidden;
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a.project-box:hover {
+            border-color: var(--glacier-soft);
+        }
+
+        .project-box img,
+        .project-box video {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            display: block;
+            background: #E3EDEF;
+        }
+
+        .project-text {
+            padding: 14px 16px 18px;
+        }
+
+        .project-box h3 {
+            font-size: 1.1rem;
+            color: var(--glacier);
+            margin-bottom: 4px;
+        }
+
+        .project-box p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.98rem;
+        }
+
+        .project-box .cta {
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: 600;
+            color: var(--glacier-soft);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--glacier);
+            color: #cfe0e3;
+            text-align: center;
+            padding: 18px 20px;
+            margin-top: 48px;
+            font-size: 0.95rem;
+        }
+
+        footer a {
+            color: var(--apricot);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 32px 20px;
+            }
+
+            .header-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <img src="profile.jpeg" alt="Portrait of Shehnaz Maryam" />
+            <div>
+                <h1>Shehnaz Maryam</h1>
+                <p>Computer Science Student (BSCS)</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>About me</h2>
+            <p>I’m Shehnaz Maryam, a CS &amp; IT student focused on practical software engineering, AI-driven tools,
+                cybersecurity, and interface design. Through academic projects like CampusFlow and hands-on coursework,
+                I’ve worked on structured problem-solving, clean user interfaces, and reliable workflows. I’m eager to
+                take on challenging projects, collaborate with others, and keep sharpening my technical and design
+                skills.</p>
+        </section>
+
+        <section class="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Adobe Illustrator</li>
+                <li>Figma</li>
+                <li>Canva</li>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Portfolio projects</h2>
+            <div class="project-row">
+
+                <a class="project-box" href="logo.jpeg" target="_blank" rel="noopener">
+                    <img src="logo.jpeg" alt="K2 Restaurant logo" loading="lazy" />
+                    <div class="project-text">
+                        <h3>K2 Restaurant Logo</h3>
+                        <p>A sleek and modern emblem representing the restaurant’s identity.</p>
+                    </div>
+                </a>
+
+                <a class="project-box" href="momos.jpeg" target="_blank" rel="noopener">
+                    <img src="momos.jpeg" alt="K2 Restaurant flyer for steamed momos" loading="lazy" />
+                    <div class="project-text">
+                        <h3>Momos Promotion</h3>
+                        <p>A promotional flyer highlighting the daily special: steamed momos.</p>
+                    </div>
+                </a>
+
+                <a class="project-box" href="promo.jpg" target="_blank" rel="noopener">
+                    <img src="promo.jpg" alt="K2 Restaurant promotional flyer" loading="lazy" />
+                    <div class="project-text">
+                        <h3>Dining Promotion</h3>
+                        <p>A promotional flyer highlighting the dining experience and daily specials.</p>
+                    </div>
+                </a>
+
+                <a class="project-box" href="menu.jpeg" target="_blank" rel="noopener">
+                    <img src="menu.jpeg" alt="K2 Restaurant menu" loading="lazy" />
+                    <div class="project-text">
+                        <h3>K2 Restaurant Menu</h3>
+                        <p>A visual display of the diverse food and beverage options offered.</p>
+                    </div>
+                </a>
+
+                <a class="project-box" href="scene.jpeg" target="_blank" rel="noopener">
+                    <img src="scene.jpeg" alt="Cozy, well-lit K2 restaurant interior" loading="lazy" />
+                    <div class="project-text">
+                        <h3>Ambiance Promotion</h3>
+                        <p>A cozy, well-lit restaurant scene highlighting ambiance and customer satisfaction.</p>
+                    </div>
+                </a>
+
+                <div class="project-box">
+                    <video controls preload="metadata">
+                        <source src="video.mp4" type="video/mp4" />
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="project-text">
+                        <h3>K2 Restaurant Video</h3>
+                        <p>A short promotional video showing the restaurant’s interior and customer experience.</p>
+                    </div>
+                </div>
+
+                <a class="project-box"
+                    href="https://www.figma.com/design/UkQT17icPCt28Lo9FdKpBm/Untitled?node-id=0-1&t=9lZa1sTN8jbTcNku-1"
+                    target="_blank" rel="noopener">
+                    <img src="indrive.jpeg" alt="inDrive app interface overview" loading="lazy" />
+                    <div class="project-text">
+                        <h3>inDrive App Overview</h3>
+                        <p>A structured breakdown of the inDrive app interface.</p>
+                        <span class="cta">View design on Figma</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>Contact</h2>
+            <p><strong>Email:</strong> <a href="mailto:shanuubalti@gmail.com">shanuubalti@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+923404061413">0340 4061413</a></p>
+            <p><strong>Location:</strong> Rawalpindi</p>
+        </section>
+    </main>
+
+    <footer>
+        <p style="margin:0">© 2026 Shehnaz Maryam. <a href="mailto:shanuubalti@gmail.com">Get in touch</a></p>
+    </footer>
+
+</body>
+
+</html>
